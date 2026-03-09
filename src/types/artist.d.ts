@@ -14,3 +14,7 @@ export interface Artist {  // <--- Make sure "export" is here
   };
   tags: string[];
 }
+export interface Artist {
+  // ... existing fields
+  subreddit?: string; 
+}
